@@ -5,7 +5,6 @@
 - [Supported Formats](Supported-formats)
 - [Extractors](Extractors)
 - [Reporting a Bug](Reporting-a-Bug)
-- [Navigating and Understading unblob's Code Base](codebase-navigation)
 
 ## Contributing
 
