@@ -10,7 +10,6 @@
 
 - [Setting up an unblob Development Environment](Setting-Up-an-unblob-Development-Environment)
 - [Contributing to unblob](Contributing-to-unblob)
-- [Common unblob Coding Mistakes](Common-unblob-Handler-Mistakes)
 - [Development Guidelines](Development-Guidelines)
 
 ## unblob Development
