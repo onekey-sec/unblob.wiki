@@ -1,6 +1,5 @@
 ## Getting Started
 
-- [Using unblob](Using-unblob)
 - [Supported Formats](Supported-formats)
 - [Extractors](Extractors)
 - [Reporting a Bug](Reporting-a-Bug)
