@@ -6,7 +6,6 @@
 
 ## Contributing
 
-- [Setting up an unblob Development Environment](Setting-Up-an-unblob-Development-Environment)
 - [Contributing to unblob](Contributing-to-unblob)
 - [Development Guidelines](Development-Guidelines)
 
