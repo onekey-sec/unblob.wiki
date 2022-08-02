@@ -1,6 +1,5 @@
 ## Getting Started
 
-- [Installing unblob](Installing-unblob)
 - [Using unblob](Using-unblob)
 - [Supported Formats](Supported-formats)
 - [Extractors](Extractors)
