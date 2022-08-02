@@ -6,7 +6,6 @@
 
 - [Creating an unblob handler](Creating-an-unblob-Handler)
 - [Creating an unblob extractor](Creating-an-unblob-Extractor)
-- [Testing unblob handlers](testing-unblob-handlers)
 
 ## Github Resources
 
