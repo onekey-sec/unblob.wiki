@@ -6,7 +6,6 @@
 
 ## Contributing
 
-- [Contributing to unblob](Contributing-to-unblob)
 - [Development Guidelines](Development-Guidelines)
 
 ## unblob Development
