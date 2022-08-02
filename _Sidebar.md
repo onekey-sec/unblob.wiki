@@ -4,10 +4,6 @@
 - [Extractors](Extractors)
 - [Reporting a Bug](Reporting-a-Bug)
 
-## Contributing
-
-- [Development Guidelines](Development-Guidelines)
-
 ## unblob Development
 
 - [Creating an unblob handler](Creating-an-unblob-Handler)
