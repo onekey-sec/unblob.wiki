@@ -1,6 +1,5 @@
 ## Getting Started
 
-- [Extractors](Extractors)
 - [Reporting a Bug](Reporting-a-Bug)
 
 ## unblob Development
